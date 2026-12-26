@@ -1,7 +1,7 @@
 # Une journée
 
-Petit jeu pour téléphone, en français : cinq questions, un seul choix à chaque fois, puis on simule la suite et on explique pourquoi le choix était bon ou mauvais.
+Petit jeu pour téléphone, en français : deux parties de quatre questions. On choisit, on regarde ce que ce choix aurait donné, puis on comprend pourquoi il était bon ou mauvais.
 
 https://om-el.github.io/journee/
 
-Tout est inventé : aucun vrai service, aucune vraie faille, aucune vraie donnée. La page n'envoie rien et ne garde rien.
+Les services, les fichiers et les mots de passe sont inventés. Les rares chiffres viennent de sources publiques, citées dans le jeu. La page n'envoie rien et ne garde rien.
