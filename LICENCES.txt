@@ -4,7 +4,4 @@ Montserrat, Copyright 2011 The Montserrat Project Authors (https://github.com/Ju
 IBM Plex Mono, Copyright 2017 IBM Corp. All rights reserved., SIL Open Font License 1.1
 https://openfontlicense.org
 
-Les vidéos du dossier clips et l'image d'accueil ont été fabriquées pour ce jeu.
-Les personnages partent du corps de base de MakeHuman (http://www.makehumancommunity.org), publié en CC0 1.0.
-Les mots écrits dans l'image sont en Archivo (Copyright 2020 The Archivo Project Authors, https://github.com/Omnibus-Type/Archivo)
-et en IBM Plex Mono, deux polices sous SIL Open Font License 1.1.
+Les vidéos du dossier clips et l'image d'accueil ont été fabriquées pour ce jeu. Les mots écrits dedans sont dans ces deux mêmes polices.
